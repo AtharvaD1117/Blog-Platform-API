@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlogPlatformAPI", "BlogPlatformAPI.csproj", "{AB1D4134-576A-EB87-9998-9DE77D12B002}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB1D4134-576A-EB87-9998-9DE77D12B002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB1D4134-576A-EB87-9998-9DE77D12B002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB1D4134-576A-EB87-9998-9DE77D12B002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB1D4134-576A-EB87-9998-9DE77D12B002}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {30F7456E-4D22-4F65-8E1C-CF35141E221C}
+	EndGlobalSection
+EndGlobal
