@@ -23,20 +23,13 @@ ASP.NET Core Web API for a Blog Platform with:
 
 ---
 
-## **Features**
-
-- CRUD operations for Users, Posts, and Comments  
-- Foreign key relationships and cascade rules  
-- Background tasks handled with Hangfire  
-- Database migrations with EF Core  
-- API versioning  
-- Pagination and caching for efficient queries  
-
----
-
 ## **Requirements**
 
 - [.NET 7 SDK](https://dotnet.microsoft.com/download/dotnet/7.0)  
 - [SQL Server](https://www.microsoft.com/en-us/sql-server) (Express or full)  
 - [Visual Studio 2022](https://visualstudio.microsoft.com/) / VS Code  
 - Hangfire Dashboard included in project  
+
+API base URL: http://localhost:5277
+
+Swagger UI: http://localhost:5277/swagger/index.html
